@@ -1,0 +1,40 @@
+h1{
+    color:rebeccapurple
+}
+p{
+    color:rgb(79, 75, 202)
+}
+.about-the-present{
+    color:rgb(106, 197, 70)
+}
+.present-title{
+    color:hotpink
+}
+/* section{
+    background-color:rgb(204, 223, 223)
+} */
+.about-the-present{
+    background-color: blueviolet;
+    max-width: 500px;
+    padding: 10px;
+    border-color: black;
+    border: 1px solid black;
+    margin: 10px;
+}
+.about-the-present-container{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around; 
+    align-items: center;
+}
+
+body.dark {
+    background:black;
+    color: white;
+}
+
+body.light {
+    background:white;
+    color: black;
+
+}
